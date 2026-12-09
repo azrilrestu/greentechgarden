@@ -133,3 +133,4 @@ Berikut adalah peta pinout (*GPIO Mapping*) pada board ESP32:
 3. Buka tab **Profile** di aplikasi -> klik **Ubah Hardware** -> pilih **Cari Otomatis** untuk mendeteksi IP ESP32 secara instan.
 4. Aplikasi akan terhubung via WebSocket secara real-time.
 # greentechgarden
+# greentechgarden
